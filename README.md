@@ -67,6 +67,24 @@ Je suis à l'aise aussi bien côté code que côté pilotage de projet.
 ### 🚀 Projets à la une
 
 - 🗳️ **[Gestion des élections universitaires](https://github.com/Abdellatif-ELHOBBI/gestion_elections_vf)** — application web Laravel / MySQL, pilotée de bout en bout (besoins, conception, documentation, hébergement).
+- 🎬 **[Movie Recommendation App](https://github.com/Abdellatif-ELHOBBI/movie-recommendation-app)** — application mobile Flutter (API TMDb, Clean Architecture, Riverpod, Firebase Auth, backend PHP / MySQL).
+
+---
+
+### 📊 Activité GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdellatif-ELHOBBI&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=fr" alt="Statistiques GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdellatif-ELHOBBI&layout=compact&theme=github_dark&hide_border=true&locale=fr" alt="Langages les plus utilisés"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abdellatif-ELHOBBI&theme=github-dark-blue&hide_border=true&locale=fr" alt="Série de contributions"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdellatif-ELHOBBI&theme=github-compact&hide_border=true&area=true" alt="Graphe d'activité"/>
+</p>
 
 ---
 
