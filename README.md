@@ -67,8 +67,6 @@ Je suis à l'aise aussi bien côté code que côté pilotage de projet.
 ### 🚀 Projets à la une
 
 - 🗳️ **[Gestion des élections universitaires](https://github.com/Abdellatif-ELHOBBI/gestion_elections_vf)** — application web Laravel / MySQL, pilotée de bout en bout (besoins, conception, documentation, hébergement).
-- 🎬 **[Movie Recommendation App](https://github.com/Abdellatif-ELHOBBI/movie-recommendation-app)** — application de recommandation de films.
-- 🌐 **[WebProject](https://github.com/Abdellatif-ELHOBBI/WebProject)** — projet web Laravel / Blade.
 
 ---
 
