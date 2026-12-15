@@ -82,10 +82,6 @@ Je suis à l'aise aussi bien côté code que côté pilotage de projet.
   <img src="https://streak-stats.demolab.com?user=Abdellatif-ELHOBBI&theme=github-dark-blue&hide_border=true&locale=fr" alt="Série de contributions"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdellatif-ELHOBBI&theme=github-compact&hide_border=true&area=true" alt="Graphe d'activité"/>
-</p>
-
 ---
 
 ### 🎓 Formation & certifications
